@@ -1,1 +1,1 @@
-# dsa-and-sem2-prep
+# 2nd_sem_prep
